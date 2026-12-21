@@ -29,7 +29,7 @@ const JobDetail = () => {
     id: parseInt(id || "1"),
     title: "Développeur Full-Stack Senior",
     company: "TechCorp",
-    logo: "/placeholder.svg",
+    logo: import.meta.env.BASE_URL + "placeholder.svg",
     location: "Paris",
     remoteType: "Hybride",
     contractType: "CDI",
